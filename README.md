@@ -1,3 +1,5 @@
+![image](https://i.pinimg.com/736x/dd/36/bf/dd36bf9c499facfb7782ef7b906caeba.jpg)
+
 __**$\textcolor[rgb]{0,1,0}{𝖶𝗁𝗂𝗍𝖾 𝖫𝗂𝗅𝗒/𝖲𝗐𝗂𝗋𝗅𝗒}$**__
 
 18, Aussie Any/They 
