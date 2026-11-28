@@ -4,8 +4,7 @@ __**$\textcolor[rgb]{0,1,0}{𝖶𝗁𝗂𝗍𝖾 𝖫𝗂𝗅𝗒/𝖲𝗐𝗂�
 
 18, Aussie Any/They 
 
-This is a small thing for pony town ![image](https://i.pinimg.com/736x/6b/01/f5/6b01f530b7876c479ff300416c81c4f5.jpg)
-
+This is a small thing for pony town 
 
 C+H Freely unless specified not to
 
