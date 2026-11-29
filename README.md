@@ -10,4 +10,6 @@ C+H Freely unless specified not to
 
 I am mostly always off tab or afk so W2int is heavily recommended 
 
+Do Not cover unless friend : Do Not Copy/Inspo unless friend
+
 ![image](https://i.pinimg.com/736x/73/ec/7e/73ec7e5a8e2942c1c5393f7afb7ac260.jpg)
